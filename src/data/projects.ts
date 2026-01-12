@@ -26,7 +26,7 @@ export const projects: Project[] = [
         title: "Food Delivery App",
         category: "App Design",
         subtitle: "Mobile UI/UX",
-        image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBUKAJrLKRgD9YprVEbPDMlNr2hBzL8oIpjPYPulbsf3KevlV0AFQ0pBp4_QlOA7VlxdpobkNxqRF4fKO5zLvY3np_4WiRuyArwE08JqjoMsoHbv7rsoJ7YnWGt4hlkffAdnFBXEpUx_rBZO0v96cfhFr2P6v_mMNgrbKudLVapStQXqS-jhA0nU8muBgtqRZ5k6jqWJH7txko_9AqW5rNJb_dcKA7DWaXKrhofTA_0nUhb2PTbwLN8Wirqeslg3yWjJQqsyvivXmI",
+        image: "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?q=80&w=1600&auto=format&fit=crop",
         color: "orange-accent", // Custom color defined in globals/tailwind
         client: "YumExpress",
         role: "Lead Product Designer",
@@ -40,7 +40,7 @@ export const projects: Project[] = [
             {
                 title: "The Solution",
                 content: "We redesigned the ordering flow to be linear and transparent. By introducing a 'Quick Order' feature and real-time map tracking, we reduced friction and improved trust.",
-                image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBUKAJrLKRgD9YprVEbPDMlNr2hBzL8oIpjPYPulbsf3KevlV0AFQ0pBp4_QlOA7VlxdpobkNxqRF4fKO5zLvY3np_4WiRuyArwE08JqjoMsoHbv7rsoJ7YnWGt4hlkffAdnFBXEpUx_rBZO0v96cfhFr2P6v_mMNgrbKudLVapStQXqS-jhA0nU8muBgtqRZ5k6jqWJH7txko_9AqW5rNJb_dcKA7DWaXKrhofTA_0nUhb2PTbwLN8Wirqeslg3yWjJQqsyvivXmI"
+                image: "https://images.unsplash.com/photo-1556742502-ec7c0e9f34b1?q=80&w=1600&auto=format&fit=crop"
             }
         ]
     },
@@ -49,7 +49,7 @@ export const projects: Project[] = [
         title: "Agency Website",
         category: "Web Design",
         subtitle: "Digital Experience",
-        image: "https://lh3.googleusercontent.com/aida-public/AB6AXuDG0Fd7eVcW79axd1g-xZVBV8XY_UChmqwn98JV1dgxzg4sT-Cev84UAZ_zCHC2fzMMxQCgmZdt6bCdt7dxduk0b0hKnkT4CJNzKaKB3Krhxk63tq5U6an_XwjhFi-2upFvKgnA3Tc8f3YI88jfl4OF-kPyhbof-QQ-cgpPwmLYzuL3F4Ka90trQpxE9qy_oEWnbdqWLuwq1g7I0nKIniWP-tQbBo1oPaqqB-ilWE9U95pz1hNw8qQAy_i2yYtDNNrhJhZCIEbJ7-U",
+        image: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?q=80&w=1600&auto=format&fit=crop",
         color: "primary",
         client: "Elevate Digital",
         role: "UI/UX Designer",
@@ -67,7 +67,7 @@ export const projects: Project[] = [
         title: "Brand Identity",
         category: "Branding",
         subtitle: "Visual Guidelines",
-        image: "https://lh3.googleusercontent.com/aida-public/AB6AXuAPpsamgz8yLT-SeDHIDC2divR7otu9eqmdlAuU8Aw9oiU4eW7ktfzsJn__HKnTPiaCr1uefoE429N-SGIMiQ3R_tVgtjyg7FzTnjByGVWE-9UVoiIf6KNJQgovhrnXPrChnEbD02QI1KjWVcrA5_BJpE8QDyICK8oyJ6nbyG8iRlGzzf5L6LnMDRAG5lw6_Q8qtvG1_wtjfcpIfMRWJsDdFi0yl3fR-JPBBN98WqQ2BRd6Rh1zWWXOi5ephv7pSLM_PkknQHrsSAk",
+        image: "https://images.unsplash.com/photo-1600607686527-6fb886090705?q=80&w=1600&auto=format&fit=crop",
         color: "coral",
         client: "North Star",
         role: "Brand Designer",
@@ -80,7 +80,7 @@ export const projects: Project[] = [
         title: "Zen Finance",
         category: "App Design",
         subtitle: "Dashboard Design",
-        image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBIcE1okiGb5GIlfXgfpz0oSpzHF_0DvnzIw8j0GcauUUByud52U_DwPxBkpctrZtP6vrSM9jI6yxaycBrhGILYUuhfoFU7sb4bzP3Z-PkIAfq38MQsQJMKUDYzuKOkEKx6S9N4BbD48rQKA2-2MT77-PwsdssfwtQ0nr6au5StY7XCK3nMGM4gwc2nOAe2tsMghxWGp6IJtGM48BXqaJCusSz8wGs2vfKntzjZcwSkMiY6R_1YINa6Wekz7Z1RUBVrnSdr8YkJDxM",
+        image: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1600&auto=format&fit=crop",
         color: "orange-accent",
         client: "ZenFi",
         role: "Product Designer",
@@ -93,7 +93,7 @@ export const projects: Project[] = [
         title: "Minimalist Shop",
         category: "Web Design",
         subtitle: "Web E-Commerce",
-        image: "https://lh3.googleusercontent.com/aida-public/AB6AXuBwnPBJ8z80erZkvXlN_jph0Lo8YBiZzGLXH3NJQ14522m_0D3V_BmRBUwb4gyzwJsHg2NeoA95EzX-lpRURu6IPco_DVF3wAscXHEDsoJPAF8GkjwBxYGeSKfdXRImFVsD9mZtOhLH238YrYVaaupp1tMOZ-O4TEM1HuDKjZABswCi57LxfqReBHPvHKu0u68HsQk8DooPcFDYG0JNaB1fSV86Bx3ZJa-RxXh-2iHsP3KKYbxFFA4IlBVgUHw1KEc7R5vDlvf0_fGc",
+        image: "https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=1600&auto=format&fit=crop",
         color: "primary",
         client: "Basic Goods",
         role: "Web Designer",
@@ -106,7 +106,7 @@ export const projects: Project[] = [
         title: "Eco Cosmetics",
         category: "Branding",
         subtitle: "Package Branding",
-        image: "https://lh3.googleusercontent.com/aida-public/AB6AXuC4wEmBk7r-10SJwYNX08zEqyBZbbaF_M8G3-Zx9px77h8sWvxDioqchpdWCnV2ukbl-v43hmXaX6KjRyylklmZvzZzAvHVq-w2h0Mc_Y4RY4TBmqjqDxC3bAl69l-TBGhO3sg7aqjT6LebBB2ZGdA4wZuPns6W6URvfVHdj_Rgs6U5xwRAjSahqKiEOYz-zSwI8KNbsXVsqHWQUQ1oxauBMaVf0YtOl44_PRd0Fj57op3A80WshUXbWh8i9G4SKKQwKB9v8gnmopg",
+        image: "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=1600&auto=format&fit=crop",
         color: "coral",
         client: "Pure Earth",
         role: "Creative Director",

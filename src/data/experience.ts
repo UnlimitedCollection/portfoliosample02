@@ -65,7 +65,7 @@ export const testimonials: Testimonial[] = [
             "Binjan has an incredible eye for detail. The transition from wireframes to high-fidelity designs was seamless and beautiful.",
         name: "Sarah Jenkins",
         role: "Product Manager, TechStream",
-        image: "https://lh3.googleusercontent.com/aida-public/AB6AXuDZGzLy7ubRpfCZPHNhlPxsc6qe8jUlYorKg2qe5Ytilx_SEdMeE4_LMF5tK3mlrue2yaH1jtn2Iwkx7uX7DFFxD6pCzWr-qkyrxfRDBfulC55w7whxszBzveMd_AmTAqyRqPi-wXTg563ZXqS09UguBExlFSbaVfJj0-j_DHSUfqQE2AziuSbr_gkIooPClfGYVoOuqpELE4HZT8sD2IS2-gfNswClD9GyLxXNlPiAm4iCXpiOXuwAQGZbgpGvtn6JgXTuI3XysaQ",
+        image: "https://images.unsplash.com/photo-1494790108377-be9c29b29330?q=80&w=200&auto=format&fit=crop",
     },
     {
         id: "david",
@@ -73,7 +73,7 @@ export const testimonials: Testimonial[] = [
             "Working with Binjan was a game changer for our brand. The visual language created truly resonates with our target audience.",
         name: "David Chen",
         role: "Founder, ArchiBuild",
-        image: "https://lh3.googleusercontent.com/aida-public/AB6AXuB1G3Sl1kztZjDvyBKOttuoldzVPlzXg-68HNrlCS7UEUtyAH5EqgyQGdQMxTWdKxT145MHq5mFiXZLRPwvt9h7KErp0R7ntYcIup7WIb7WUFQ0yLZmTUdEJ6urLo_IgVsdjg_cNG_9KfTzSi9q2oxQgpPpfAMBloHOGMtQ2UkWOL-fnlmoGTf-DItYE0UOEyH2McmFRP2v3UP57XBlKyQCLx2J1yOZTVwK6CdDQoT4E-L9kIcFNfciwzCCHiSMFuUeUqzxsEAZX8c",
+        image: "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?q=80&w=200&auto=format&fit=crop",
     },
     {
         id: "elena",
@@ -81,6 +81,6 @@ export const testimonials: Testimonial[] = [
             "Proactive, creative, and highly professional. Binjan doesn't just design interfaces; they solve complex business problems.",
         name: "Elena Rodriguez",
         role: "UX Lead, Global Solution",
-        image: "https://lh3.googleusercontent.com/aida-public/AB6AXuDKZoCjKLB45Buy_jmV7fdgjEqj3WIiHu6YjV2i0BxDuZDlf2kaxlZ88SXxYqnf8jbRVy6xg5bNpnyPJviZkVg4eWPrnXc4akSBanQU3BnMTyyY9PEMVFcmagKfFXFjG0LqngTDtl5hAWwYXTAxRc6NHNVb9PtjJva6FriX7IvnDblZvz-IpIwj5TEDJCl9V2f2hn0_89mOLr2-JQaLuguDb4wPAjyuLjKcGq7L75xdrqKZYQ1tC91cVp-AFx6yqJRfanqpfm3XxhQ",
+        image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?q=80&w=200&auto=format&fit=crop",
     },
 ];

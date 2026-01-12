@@ -41,7 +41,7 @@ export default function Hero() {
                     {/* Image */}
                     <div className="absolute inset-0 rounded-xl overflow-hidden shadow-2xl translate-x-4 -translate-y-4 relative">
                         <Image
-                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDC6_urc63KQZv4jErZlKDgjIRSLDb17Pi5BCRoA0j-oMq7krwJQuQZTXXZgqMUoc49oz9pty5lQHce4N7trCQezMnA1TGv4K19h4V0h7LWIYHQo3SDBNkWuel0m32CSVbJOP7xDE1ytgX-VbLWzaPKk5BfbvMnjFTA1VkERF4I8ZRdy087PG-ug1Tw9xip5Po79-m6Gb1rR0g7MFVBulNcOPTQ8w299DG7oeUIqmZ6ECHITWvbasw4ChkoiIj3BkhZscxq8wzV2yE"
+                            src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?q=80&w=1000&auto=format&fit=crop"
                             alt="Portrait of Binjan"
                             fill
                             className="object-cover"
