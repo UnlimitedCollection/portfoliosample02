@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Binjan | UI/UX Designer Portfolio</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ee4b2b",
+                        "background-light": "#f8f6f6",
+                        "background-dark": "#221310",
+                        "mustard": "#EDB33C",
+                        "cream": "#F8F7F1",
+                        "teal-accent": "#2D9DA6",
+                        "coral-accent": "#FF7F50"
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "2xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        html { scroll-behavior: smooth; }
+        body { background-color: #EDB33C; } /* Mustard background */
+        .inner-container {
+            max-width: 1200px;
+            margin: 40px auto;
+            background-color: #F8F7F1;
+            border-radius: 2rem;
+            box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+            overflow: hidden;
+            position: relative;
+        }
+        .sticky-nav {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background-color: rgba(248, 247, 241, 0.8);
+            backdrop-filter: blur(8px);
+        }
+    </style>
+</head>
+<body class="font-display text-[#1b100d] p-4 md:p-10">
+<!-- Main Framed Container -->
+<div class="inner-container min-h-screen">
+<!-- Navigation -->
+<header class="sticky-nav border-b border-[#e7d3cf]/30 px-6 md:px-12 py-5 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="bg-primary text-white p-1 rounded-lg">
+<span class="material-symbols-outlined block">category</span>
+</div>
+<h2 class="text-xl font-black tracking-tighter">BINJAN</h2>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#home">Home</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#services">Services</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#works">Works</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#experience">Experience</a>
+<a class="text-sm font-semibold hover:text-primary transition-colors" href="#contact">Contact</a>
+</nav>
+<button class="bg-primary text-white px-6 py-2.5 rounded-full text-sm font-bold hover:opacity-90 transition-all">
+                Hire Me
+            </button>
+</header>
+<!-- Hero Section -->
+<section class="px-6 md:px-16 py-12 md:py-24" id="home">
+<div class="grid md:grid-cols-2 gap-12 items-center">
+<div>
+<span class="inline-block px-4 py-1.5 bg-primary/10 text-primary text-xs font-bold tracking-widest uppercase rounded-full mb-6">
+                        Available for freelance
+                    </span>
+<h1 class="text-5xl md:text-7xl font-black leading-[1.1] tracking-tight mb-6">
+                        Hey There,<br/>I'm Binjan
+                    </h1>
+<p class="text-lg md:text-xl text-[#1b100d]/70 max-w-md mb-8 leading-relaxed">
+                        A Senior UI/UX Designer dedicated to crafting high-fidelity digital experiences that bridge the gap between people and products.
+                    </p>
+<div class="flex items-center gap-4">
+<a class="bg-primary text-white px-8 py-4 rounded-xl font-bold flex items-center gap-2 hover:shadow-lg transition-all group" href="#works">
+                            View My Work
+                            <span class="material-symbols-outlined transition-transform group-hover:translate-x-1">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="relative">
+<!-- Image with Teal Brush Stroke Accent -->
+<div class="relative z-10 w-full aspect-[4/5] overflow-hidden rounded-2xl bg-[#2D9DA6]/10">
+<img alt="Professional portrait of Binjan the designer" class="w-full h-full object-cover grayscale hover:grayscale-0 transition-all duration-700" data-alt="Close up portrait of a male designer smiling" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA-J-xB-VPDtifLEsnjg076GAQiQueZIHxdgfsiC95_rsOFgeVFFChBKfUiRK2Xltgo3LLspcAF9Q8MD48F9MLgcEp3Cks5ggVAHV7fO4isU5KKJrRpbd5MvJMrAqGnl3qZ8bDsb21x6QAm2q3UmrKjzJY61nlH-6l2C0aECOESkpZSLzE1qU2hduz7l2447UC6r4VU6G8_VAJc4RFbxhXEb7YOqMRYZhmpWdLKk-YFpPwdgqAP9zCtL1JNKYVYnd5o8ZIAkQ9QO2I"/>
+<!-- Brush Stroke SVG/Overlay Effect -->
+<div class="absolute -bottom-4 -left-4 w-32 h-32 bg-teal-accent/30 rounded-full blur-3xl -z-10"></div>
+<div class="absolute top-10 right-10 w-24 h-24 bg-primary/20 rounded-full blur-3xl -z-10"></div>
+</div>
+<!-- Certified Badge -->
+<div class="absolute -top-6 -right-6 md:-right-10 bg-white p-4 rounded-full shadow-2xl flex flex-col items-center justify-center w-28 h-28 border-4 border-teal-accent z-20 transform rotate-12">
+<span class="material-symbols-outlined text-teal-accent text-3xl">verified</span>
+<span class="text-[10px] font-black text-center mt-1 uppercase tracking-tighter">Certified Professional</span>
+</div>
+</div>
+</div>
+</section>
+<!-- Services Section -->
+<section class="px-6 md:px-16 py-20 bg-white/50" id="services">
+<div class="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-4">
+<div class="max-w-xl">
+<h2 class="text-3xl md:text-4xl font-black mb-4">Services</h2>
+<p class="text-[#1b100d]/60">Specializing in high-impact design solutions across digital touchpoints.</p>
+</div>
+<div class="h-[2px] flex-grow mx-8 bg-[#e7d3cf]/50 hidden md:block mb-4"></div>
+</div>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="bg-white p-8 rounded-2xl border border-[#e7d3cf]/20 shadow-sm hover:shadow-xl transition-all group">
+<div class="w-14 h-14 rounded-full bg-teal-accent/10 flex items-center justify-center mb-6 group-hover:bg-teal-accent group-hover:text-white transition-all">
+<span class="material-symbols-outlined">desktop_windows</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Website Design</h3>
+<p class="text-sm text-[#1b100d]/60 leading-relaxed">
+                        Crafting responsive and aesthetic web solutions tailored to conversion and user engagement.
+                    </p>
+</div>
+<!-- Card 2 -->
+<div class="bg-white p-8 rounded-2xl border border-[#e7d3cf]/20 shadow-sm hover:shadow-xl transition-all group">
+<div class="w-14 h-14 rounded-full bg-mustard/10 flex items-center justify-center mb-6 group-hover:bg-mustard group-hover:text-white transition-all">
+<span class="material-symbols-outlined">smartphone</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Mobile App Design</h3>
+<p class="text-sm text-[#1b100d]/60 leading-relaxed">
+                        Building intuitive mobile experiences for iOS and Android with a focus on usability.
+                    </p>
+</div>
+<!-- Card 3 -->
+<div class="bg-white p-8 rounded-2xl border border-[#e7d3cf]/20 shadow-sm hover:shadow-xl transition-all group">
+<div class="w-14 h-14 rounded-full bg-coral-accent/10 flex items-center justify-center mb-6 group-hover:bg-coral-accent group-hover:text-white transition-all">
+<span class="material-symbols-outlined">fingerprint</span>
+</div>
+<h3 class="text-xl font-bold mb-3">Brand Identity</h3>
+<p class="text-sm text-[#1b100d]/60 leading-relaxed">
+                        Developing unique visual identities for modern brands that resonate with their core values.
+                    </p>
+</div>
+</div>
+</section>
+<!-- Works Gallery -->
+<section class="px-6 md:px-16 py-20" id="works">
+<h2 class="text-3xl md:text-4xl font-black mb-12">My Latest Works</h2>
+<div class="grid md:grid-cols-2 gap-10">
+<!-- Work 1 -->
+<div class="group cursor-pointer">
+<div class="overflow-hidden rounded-2xl mb-4 relative aspect-[16/10]">
+<img alt="Fintech App Design" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Mobile app interface for financial management" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBvTE_-D_XKAGoHZDIBxgawqz5G-AwYx-D9jR1lnvjO_xIWqQImEkOK0VoxN6G6_Nhw6k99rR-6kQpgW3rbvMC-qUyQISYUDuAlrHKK0hN8LMVVd0AOOtfogSkKIimQNfDD3UYF-dy8MwPaChPG3PyOS3WRFbFoHmwxPyw1awxsyeW97bey-6QDWv6ViwSfL-OjFvXl_X7Pytm2o8s6ZVlj9pjBd_ftLQdZeKGu-Yiy0v3V29Xv8HCOJQ70czSgj_PQMhiKKZbncIo"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="bg-white text-black px-6 py-2 rounded-full font-bold">View Case Study</span>
+</div>
+</div>
+<div class="flex items-center justify-between">
+<div>
+<h4 class="text-xl font-bold">Vault - Fintech Banking</h4>
+<p class="text-sm text-[#1b100d]/50">UX Research / UI Design</p>
+</div>
+<span class="px-3 py-1 bg-[#e7d3cf]/30 rounded-full text-xs font-bold">2023</span>
+</div>
+</div>
+<!-- Work 2 -->
+<div class="group cursor-pointer">
+<div class="overflow-hidden rounded-2xl mb-4 relative aspect-[16/10]">
+<img alt="E-commerce Dashboard" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="Clean web dashboard for e-commerce analytics" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCLu_suRq9v-hOQEw76JsIRH1EcGO-VIw1qZHIPEy_anmCDOmEwF0nbyXoC3tEF3MuYvfbiY8IJ3t_GiU7tuCDZDKjzuZdMwfthFJAYVfs1Hkaa1D0f2UQ97Zg3yUDZQUh3b9RHSG_ztIixeooGr1dB80irPZLR81H9QaFKT0R8FKnIiUNhZP0h2Ge9p0H_1l-AuDshJF5QvDF_CQWt3j3V2j8v63KzCRxo_F2O7GUv4FU9XgM_XlmYnaPegCyTig04nhvXxzkxhaM"/>
+<div class="absolute inset-0 bg-black/40 opacity-0 group-hover:opacity-100 transition-opacity flex items-center justify-center">
+<span class="bg-white text-black px-6 py-2 rounded-full font-bold">View Case Study</span>
+</div>
+</div>
+<div class="flex items-center justify-between">
+<div>
+<h4 class="text-xl font-bold">Stellar Shop - E-comm</h4>
+<p class="text-sm text-[#1b100d]/50">Product Design / Branding</p>
+</div>
+<span class="px-3 py-1 bg-[#e7d3cf]/30 rounded-full text-xs font-bold">2024</span>
+</div>
+</div>
+</div>
+<div class="mt-12 text-center">
+<button class="border-2 border-[#1b100d] px-8 py-3 rounded-full font-bold hover:bg-[#1b100d] hover:text-white transition-all">
+                    Explore All Projects
+                </button>
+</div>
+</section>
+<!-- Experience & Process -->
+<section class="px-6 md:px-16 py-20 bg-[#F1EFEB]" id="experience">
+<div class="grid md:grid-cols-2 gap-20">
+<!-- Process -->
+<div>
+<h2 class="text-3xl font-black mb-10">My Process</h2>
+<div class="space-y-12">
+<div class="flex gap-6">
+<div class="flex-shrink-0 w-12 h-12 rounded-xl bg-white border border-[#e7d3cf] flex items-center justify-center text-primary font-black">01</div>
+<div>
+<h4 class="text-lg font-bold mb-2">Discover</h4>
+<p class="text-sm text-[#1b100d]/60">Deep diving into user needs, business goals, and technical constraints to build a solid foundation.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="flex-shrink-0 w-12 h-12 rounded-xl bg-white border border-[#e7d3cf] flex items-center justify-center text-primary font-black">02</div>
+<div>
+<h4 class="text-lg font-bold mb-2">Design</h4>
+<p class="text-sm text-[#1b100d]/60">Iterative wireframing and high-fidelity prototyping with a focus on usability and visual delight.</p>
+</div>
+</div>
+<div class="flex gap-6">
+<div class="flex-shrink-0 w-12 h-12 rounded-xl bg-white border border-[#e7d3cf] flex items-center justify-center text-primary font-black">03</div>
+<div>
+<h4 class="text-lg font-bold mb-2">Deliver</h4>
+<p class="text-sm text-[#1b100d]/60">Polishing the final pixels and collaborating with developers for a seamless hand-off and launch.</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Experience -->
+<div>
+<h2 class="text-3xl font-black mb-10">Experience</h2>
+<div class="space-y-8 relative before:absolute before:left-3 before:top-2 before:bottom-2 before:w-[2px] before:bg-[#e7d3cf]">
+<!-- Item 1 -->
+<div class="pl-10 relative">
+<div class="absolute left-[9px] top-2 w-1.5 h-1.5 rounded-full bg-primary ring-4 ring-white"></div>
+<span class="text-xs font-bold text-primary block mb-1">2021 — PRESENT</span>
+<h4 class="text-lg font-bold">Senior UI/UX Designer</h4>
+<p class="text-sm text-[#1b100d]/50 mb-2">Digital Pulse Agency</p>
+<p class="text-sm text-[#1b100d]/60">Leading end-to-end design for Fortune 500 clients and mentoring junior design staff.</p>
+</div>
+<!-- Item 2 -->
+<div class="pl-10 relative">
+<div class="absolute left-[9px] top-2 w-1.5 h-1.5 rounded-full bg-[#e7d3cf] ring-4 ring-white"></div>
+<span class="text-xs font-bold text-[#1b100d]/40 block mb-1">2018 — 2021</span>
+<h4 class="text-lg font-bold">Product Designer</h4>
+<p class="text-sm text-[#1b100d]/50 mb-2">FinTech Innovators</p>
+<p class="text-sm text-[#1b100d]/60">Focused on user-centric dashboarding and complex financial data visualization.</p>
+</div>
+<!-- Item 3 -->
+<div class="pl-10 relative">
+<div class="absolute left-[9px] top-2 w-1.5 h-1.5 rounded-full bg-[#e7d3cf] ring-4 ring-white"></div>
+<span class="text-xs font-bold text-[#1b100d]/40 block mb-1">2016 — 2018</span>
+<h4 class="text-lg font-bold">Junior Designer</h4>
+<p class="text-sm text-[#1b100d]/50 mb-2">Creative Studio Co.</p>
+<p class="text-sm text-[#1b100d]/60">Assisting in brand developments and crafting high-fidelity marketing assets.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Testimonials -->
+<section class="px-6 md:px-16 py-20 overflow-hidden">
+<h2 class="text-3xl md:text-4xl font-black mb-12 text-center">People talk about us</h2>
+<div class="flex flex-nowrap gap-6 overflow-x-auto pb-8 snap-x no-scrollbar">
+<!-- Testimonial 1 -->
+<div class="min-w-[320px] md:min-w-[400px] bg-white p-8 rounded-2xl shadow-sm border border-[#e7d3cf]/20 snap-center">
+<div class="flex items-center gap-1 mb-6 text-mustard">
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+</div>
+<p class="text-lg text-[#1b100d]/80 italic mb-8">
+                        "Binjan's ability to translate complex requirements into elegant, simple designs is unmatched. He truly understands user behavior."
+                    </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden">
+<img alt="Sarah J." class="w-full h-full object-cover" data-alt="Portrait of Sarah J. client" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCuZAladAPELwO6e2MlslhNTB7JbH8rqTjeThUiLTGRbG_7FzB7xIc0bv4_OCZH7AJ_yPfPGIbO6VE8aH5NlSJe6lAS1dteouHgJ-VLgKyjnbjcgUkVEHqGTB_mXyM_LQRul_1BUJYbNfTgaur1nr_75qmDZroQFGAyolM4lbzYkt605HclRiAvd7ilqQKvnOngkqf4v4q1wsB5mkBLq6EtzraUtMo1JZgVp67eisvYe9zuEGSkByyHLleTVOt-uo0sb0cow19KFXs"/>
+</div>
+<div>
+<h5 class="font-bold">Sarah Jenkins</h5>
+<p class="text-xs text-[#1b100d]/50">Product Manager, TechFlow</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 2 -->
+<div class="min-w-[320px] md:min-w-[400px] bg-white p-8 rounded-2xl shadow-sm border border-[#e7d3cf]/20 snap-center">
+<div class="flex items-center gap-1 mb-6 text-mustard">
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+</div>
+<p class="text-lg text-[#1b100d]/80 italic mb-8">
+                        "The mobile app he designed for us saw a 40% increase in user retention within the first month. An absolute professional."
+                    </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden">
+<img alt="Marcus R." class="w-full h-full object-cover" data-alt="Portrait of Marcus R. client" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFIcyylhW5mN6LlEKq18LJKzEPZi3l7OfILmolzwd0Fu2MMaCuJM3QnUBLRiTqsiTVQ4EiBvDkvxrhULXcqVoC7NQdUFVGQ4cAz6iv6p33XoEjSzSANQVwOf6rBcMh_AnMpcf5yqXQzC41L2MBkGQR8hMS70W6CIvGmJY846vpVE4LyKra1HUoy-mpne0b-aBb92cDMyDhWLQ_ByfVFItMZ1l8M6lfm9QLp23l-lnZoCXaIMtqL5eSaXICITMTBFTUyhptzY3E44k"/>
+</div>
+<div>
+<h5 class="font-bold">Marcus Reed</h5>
+<p class="text-xs text-[#1b100d]/50">CEO, Shoply Inc.</p>
+</div>
+</div>
+</div>
+<!-- Testimonial 3 -->
+<div class="min-w-[320px] md:min-w-[400px] bg-white p-8 rounded-2xl shadow-sm border border-[#e7d3cf]/20 snap-center">
+<div class="flex items-center gap-1 mb-6 text-mustard">
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+<span class="material-symbols-outlined fill-1">star</span>
+</div>
+<p class="text-lg text-[#1b100d]/80 italic mb-8">
+                        "Creative, responsive, and detail-oriented. Binjan is our go-to for all things branding and interface design."
+                    </p>
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden">
+<img alt="Elena V." class="w-full h-full object-cover" data-alt="Portrait of Elena V. client" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD-9cs774KJI_gj-vRH9auQ6OUdH5IARnppH4roQIWfmFENOmZJ1SOP_UkoboVxz1os8B6_CmPElM-DIcRu1WLKZgrOsWON-IUzDPsb7_9U9qS_vCeqz3dNZeg1CJVWraqseA7gYT7qwnBr-YcQeNaH1u3r24HCfFuYDAMh2A8tpoNdrSTWBvN0rNYMyIqSetKt9xYkyQ5a0zw_Mcf3plWVhD3riw6FXTG8_C4wwlUvCPswGsgabFZvrHD2wY2yybXn4TOGbcdIEsQ"/>
+</div>
+<div>
+<h5 class="font-bold">Elena Vasquez</h5>
+<p class="text-xs text-[#1b100d]/50">Marketing Lead, Zenly</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer / Contact -->
+<footer class="px-6 md:px-16 py-20 bg-primary text-white" id="contact">
+<div class="max-w-4xl mx-auto text-center">
+<h2 class="text-4xl md:text-6xl font-black mb-10 leading-tight">
+                    Let's make something <span class="text-cream">amazing together</span>
+</h2>
+<a class="text-2xl md:text-3xl font-bold underline decoration-coral-accent decoration-4 underline-offset-8 hover:text-coral-accent transition-colors" href="mailto:hello@binjan.com">
+                    hello@binjan.com
+                </a>
+<div class="mt-20 flex flex-col md:flex-row items-center justify-between gap-10 border-t border-white/20 pt-10">
+<div class="text-left">
+<p class="text-sm font-bold opacity-70 mb-2">Location</p>
+<p class="font-medium">San Francisco, CA</p>
+</div>
+<div class="flex items-center gap-8">
+<a class="hover:scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined">share</span>
+</a>
+<a class="hover:scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined">person_pin</span>
+</a>
+<a class="hover:scale-110 transition-transform" href="#">
+<span class="material-symbols-outlined">group</span>
+</a>
+</div>
+<div class="text-right hidden md:block">
+<p class="text-sm opacity-50">© 2024 Binjan Design Portfolio</p>
+</div>
+</div>
+</div>
+</footer>
+</div>
+<!-- Hidden scrollbar styling -->
+<style>
+        .no-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .no-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .fill-1 {
+            font-variation-settings: 'FILL' 1;
+        }
+    </style>
+</body></html>

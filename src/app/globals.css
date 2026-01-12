@@ -1,0 +1,40 @@
+@import "tailwindcss";
+
+:root {
+  /* Design Tokens */
+  --background: #f6f8f8; /* background-light */
+  --foreground: #102221; /* background-dark / deep-teal base for text */
+  
+  --color-primary: #13ece1;
+  --color-mustard: #EDB33C;
+  --color-cream: #F8F7F1;
+  --color-deep-teal: #184547;
+  --color-teal-accent: #1E6B67;
+  --color-coral: #F0705A;
+  
+  --font-display: var(--font-inter);
+  --font-script: var(--font-great-vibes);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-primary: var(--color-primary);
+  --color-mustard: var(--color-mustard);
+  --color-cream: var(--color-cream);
+  --color-deep-teal: var(--color-deep-teal);
+  --color-teal-accent: var(--color-teal-accent);
+  --color-coral: var(--color-coral);
+  
+  --font-display: var(--font-display);
+  --font-script: var(--font-script);
+  
+  --radius-lg: 2rem;
+  --radius-xl: 3rem;
+}
+
+body {
+  background: var(--background);
+  color: var(--color-deep-teal);
+  font-family: var(--font-display);
+}

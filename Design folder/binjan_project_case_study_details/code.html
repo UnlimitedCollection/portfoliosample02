@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Work+Sans:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#194648",
+                        "accent-mustard": "#EDB33C",
+                        "accent-cream": "#F8F7F1",
+                        "background-light": "#f6f8f8",
+                        "background-dark": "#141e1e",
+                    },
+                    fontFamily: {
+                        "display": ["Work Sans", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "1rem",
+                        "lg": "2rem",
+                        "xl": "3rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Work Sans', sans-serif;
+        }
+        .script-logo {
+            font-family: 'serif'; /* Fallback for script feel */
+            font-style: italic;
+            font-weight: 700;
+        }
+    </style>
+</head>
+<body class="bg-[#EDB33C] dark:bg-background-dark font-display text-primary min-h-screen p-4 md:p-8 lg:p-12">
+<!-- Main Content Container (The Cream Card) -->
+<main class="max-w-[1440px] mx-auto bg-[#F8F7F1] dark:bg-zinc-900 rounded-xl overflow-hidden shadow-2xl">
+<!-- Header -->
+<header class="flex justify-between items-center px-8 md:px-16 py-10">
+<div class="text-3xl font-bold tracking-tight text-primary dark:text-white script-logo">
+                Binjan
+            </div>
+<nav class="hidden md:flex gap-8 items-center">
+<a class="font-medium hover:opacity-70 transition-opacity" href="#">Services</a>
+<a class="font-medium hover:opacity-70 transition-opacity underline underline-offset-8" href="#">Works</a>
+<a class="font-medium hover:opacity-70 transition-opacity" href="#">Notes</a>
+<a class="font-medium hover:opacity-70 transition-opacity" href="#">Experience</a>
+</nav>
+<div class="md:hidden">
+<span class="material-icons text-primary dark:text-white">menu</span>
+</div>
+</header>
+<!-- Hero Section -->
+<section class="px-8 md:px-16 pb-16">
+<div class="w-full aspect-[21/9] rounded-lg overflow-hidden mb-12 bg-zinc-100 dark:bg-zinc-800">
+<img alt="Project Mockup" class="w-full h-full object-cover" data-alt="Modern mobile app UI mockup on a clean background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCnJurRAdEQynx_RaZPr7gEAgmxEUyHfbzWYFqA7eFBTvHobxE-CfJS14EfEaiVcBulrhlmInQiy7ZzLloHSXBQ8FNoTr1tT8dTU8UUw3oqYfVcxNwtj7dUqGjcRfM6e_AM_DDH-zBwNhiqtr71aFxeOzG_eF-dQve7vaJqb7RRbKYMWgI6-hbOL_BMlRNbpx-MIlp_zdzaSG6uj2s6goMuYN7HUgH_C2a0ClCz-1tMTD48k1CZoG5cuZbmS4dctNIgj1glocY3fPU"/>
+</div>
+<div class="max-w-4xl">
+<h1 class="text-5xl md:text-7xl font-bold text-primary dark:text-white leading-tight">
+                    Food Delivery App <br/>Redesign
+                </h1>
+</div>
+</section>
+<!-- Project Meta Bar -->
+<section class="border-y border-primary/10 dark:border-white/10 px-8 md:px-16 py-8">
+<div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+<div>
+<p class="text-xs uppercase tracking-widest text-primary/60 dark:text-white/60 mb-1">Role</p>
+<p class="font-semibold text-lg">Lead UI/UX Designer</p>
+</div>
+<div>
+<p class="text-xs uppercase tracking-widest text-primary/60 dark:text-white/60 mb-1">Timeline</p>
+<p class="font-semibold text-lg">3 Months</p>
+</div>
+<div>
+<p class="text-xs uppercase tracking-widest text-primary/60 dark:text-white/60 mb-1">Category</p>
+<p class="font-semibold text-lg">Mobile App</p>
+</div>
+<div>
+<p class="text-xs uppercase tracking-widest text-primary/60 dark:text-white/60 mb-1">Client</p>
+<p class="font-semibold text-lg">FoodieHub Inc.</p>
+</div>
+</div>
+</section>
+<!-- The Challenge Section -->
+<section class="px-8 md:px-16 py-24">
+<div class="grid md:grid-cols-12 gap-12">
+<div class="md:col-span-4">
+<h2 class="text-3xl font-bold text-primary dark:text-white">The Challenge</h2>
+</div>
+<div class="md:col-span-8 grid md:grid-cols-2 gap-8 text-primary/80 dark:text-white/80 leading-relaxed text-lg">
+<p>
+                        The existing FoodieHub platform suffered from high churn rates during the checkout phase. Users found the navigation cluttered, and the search functionality often returned irrelevant results, leading to frustration and lost revenue for partner restaurants.
+                    </p>
+<p>
+                        Our objective was to streamline the user journey from discovery to delivery, ensuring that every interaction felt intuitive, fast, and visually appetizing. We needed to build trust through transparency and real-time communication.
+                    </p>
+</div>
+</div>
+</section>
+<!-- The Solution & Design System Section -->
+<section class="px-8 md:px-16 pb-24">
+<div class="mb-12">
+<h2 class="text-3xl font-bold text-primary dark:text-white mb-6">The Solution</h2>
+<p class="max-w-2xl text-lg text-primary/80 dark:text-white/80">
+                    A comprehensive design system built on clarity and speed. We focused on high-quality food photography paired with a minimalist interface that lets the product shine.
+                </p>
+</div>
+<div class="w-full aspect-video rounded-lg overflow-hidden bg-primary/5 dark:bg-white/5 border border-primary/5">
+<img alt="Design System Showcase" class="w-full h-full object-cover" data-alt="UI Design system showcase with colors typography and components" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCg8082ArLZ_3C1YRcF2CYDCtkZBTBV1UuDnBxTVRCb3-ppyvN-Ou8dvP7LyOZay0vpe-SpWtuhOq0GDhI6RSRHoeJdtxpGkuY4FFRwDPJMmiZ-kHHIaFEWc7UTSA-UtsGf6_szxcmDr_OCyGxMSOaadfYTx6cvwm9rh04tiCGsMzYrTfbtjsDZ8i1C4ArdJCfTbZ3Zw2sqHyrOp28CzLtMtqpUMuE1lsjQF8vdbfPHgCuz-39m-CwVSliGTRZO-FKSHlSKD-AqpGA"/>
+</div>
+</section>
+<!-- Core Features Section -->
+<section class="bg-primary/5 dark:bg-white/5 px-8 md:px-16 py-24">
+<h2 class="text-3xl font-bold text-primary dark:text-white mb-12 text-center">Core Features</h2>
+<div class="grid md:grid-cols-3 gap-8">
+<!-- Card 1 -->
+<div class="bg-white dark:bg-zinc-800 p-10 rounded-xl shadow-sm border border-primary/5 hover:translate-y-[-4px] transition-transform">
+<div class="w-12 h-12 bg-primary/10 dark:bg-primary/30 rounded-full flex items-center justify-center mb-6">
+<span class="material-icons text-primary dark:text-accent-mustard">search</span>
+</div>
+<h3 class="text-xl font-bold mb-4">Smart Search</h3>
+<p class="text-primary/70 dark:text-white/70">Predictive text and visual category browsing helps users find their favorite meals in seconds, not minutes.</p>
+</div>
+<!-- Card 2 -->
+<div class="bg-white dark:bg-zinc-800 p-10 rounded-xl shadow-sm border border-primary/5 hover:translate-y-[-4px] transition-transform">
+<div class="w-12 h-12 bg-primary/10 dark:bg-primary/30 rounded-full flex items-center justify-center mb-6">
+<span class="material-icons text-primary dark:text-accent-mustard">location_on</span>
+</div>
+<h3 class="text-xl font-bold mb-4">Real-time Tracking</h3>
+<p class="text-primary/70 dark:text-white/70">Precise GPS integration allows users to watch their meal journey from the kitchen to their front door in real-time.</p>
+</div>
+<!-- Card 3 -->
+<div class="bg-white dark:bg-zinc-800 p-10 rounded-xl shadow-sm border border-primary/5 hover:translate-y-[-4px] transition-transform">
+<div class="w-12 h-12 bg-primary/10 dark:bg-primary/30 rounded-full flex items-center justify-center mb-6">
+<span class="material-icons text-primary dark:text-accent-mustard">shopping_bag</span>
+</div>
+<h3 class="text-xl font-bold mb-4">One-tap Checkout</h3>
+<p class="text-primary/70 dark:text-white/70">A frictionless payment flow with integrated digital wallets reduces transaction time by over 60%.</p>
+</div>
+</div>
+</section>
+<!-- Impact & Results Section -->
+<section class="px-8 md:px-16 py-24">
+<h2 class="text-3xl font-bold text-primary dark:text-white mb-12">Impact &amp; Results</h2>
+<div class="grid md:grid-cols-2 gap-8">
+<div class="bg-primary text-white p-12 rounded-xl flex flex-col justify-between aspect-video md:aspect-auto">
+<div class="text-6xl md:text-8xl font-bold mb-8">45%</div>
+<div>
+<h4 class="text-2xl font-bold mb-2">Increase in conversion</h4>
+<p class="text-white/80">More users completing their orders thanks to the revamped UX flow and trust-building UI elements.</p>
+</div>
+</div>
+<div class="bg-accent-mustard text-primary p-12 rounded-xl flex flex-col justify-between aspect-video md:aspect-auto">
+<div class="text-6xl md:text-8xl font-bold mb-8">20%</div>
+<div>
+<h4 class="text-2xl font-bold mb-2">Faster checkout</h4>
+<p class="text-primary/80">Reduction in average time spent from adding an item to cart to successful payment confirmation.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Footer CTA -->
+<section class="px-8 md:px-16 py-24 text-center border-t border-primary/5 dark:border-white/5">
+<h2 class="text-4xl md:text-5xl font-bold text-primary dark:text-white mb-10 max-w-2xl mx-auto">Liked this project? Let’s talk about yours.</h2>
+<button class="bg-primary text-white hover:bg-primary/90 transition-colors px-12 py-5 rounded-full text-lg font-semibold inline-flex items-center gap-2">
+                Get in touch
+                <span class="material-icons text-sm">arrow_forward</span>
+</button>
+</section>
+<!-- Minimal Footer Nav -->
+<footer class="px-8 md:px-16 py-10 flex flex-col md:flex-row justify-between items-center border-t border-primary/5 dark:border-white/5 text-sm text-primary/60 dark:text-white/60">
+<p>© 2024 Binjan Studio. All rights reserved.</p>
+<div class="flex gap-6 mt-4 md:mt-0">
+<a class="hover:text-primary transition-colors" href="#">LinkedIn</a>
+<a class="hover:text-primary transition-colors" href="#">Dribbble</a>
+<a class="hover:text-primary transition-colors" href="#">Instagram</a>
+</div>
+</footer>
+</main>
+<!-- Social Proof / Context Overlay (Optional aesthetic touch) -->
+<div class="mt-8 text-center text-primary/60 font-medium">
+        SCROLL TO DISCOVER MORE CASE STUDIES
+    </div>
+</body></html>

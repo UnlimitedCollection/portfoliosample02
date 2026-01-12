@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Binjan Portfolio Works Gallery</title>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<!-- Material Symbols -->
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "primary": "#1e6b68",
+              "background-light": "#f6f8f8",
+              "background-dark": "#131f1e",
+              "mustard": "#EDB33C",
+              "cream": "#F8F7F1",
+              "deep-teal": "#184547",
+              "coral": "#FF7F66",
+              "orange-accent": "#F28C33"
+            },
+            fontFamily: {
+              "display": ["Inter", "sans-serif"]
+            },
+            borderRadius: {"DEFAULT": "1rem", "lg": "2rem", "xl": "3rem", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+    </style>
+</head>
+<body class="bg-mustard min-h-screen flex items-center justify-center p-4 md:p-10 font-display">
+<!-- Main Outer Container: The Large Cream Card -->
+<div class="relative w-full max-w-[1440px] bg-cream rounded-xl lg:rounded-xl shadow-2xl overflow-hidden flex flex-col min-h-[90vh]">
+<!-- Header -->
+<header class="flex items-center justify-between px-8 md:px-16 py-8">
+<div class="flex items-center gap-2">
+<div class="size-8 text-primary">
+<svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 45.8096C19.6865 45.8096 15.4698 44.5305 11.8832 42.134C8.29667 39.7376 5.50128 36.3314 3.85056 32.3462C2.19985 28.361 1.76794 23.9758 2.60947 19.7452C3.451 15.5145 5.52816 11.6284 8.57829 8.5783C11.6284 5.52817 15.5145 3.45101 19.7452 2.60948C23.9758 1.76795 28.361 2.19986 32.3462 3.85057C36.3314 5.50129 39.7376 8.29668 42.134 11.8833C44.5305 15.4698 45.8096 19.6865 45.8096 24L24 24L24 45.8096Z"></path>
+</svg>
+</div>
+<h2 class="text-deep-teal text-2xl font-black leading-tight tracking-tight">Binjan</h2>
+</div>
+<nav class="hidden md:flex items-center gap-10">
+<a class="text-deep-teal/70 hover:text-deep-teal text-sm font-semibold transition-colors" href="#">Works</a>
+<a class="text-deep-teal/70 hover:text-deep-teal text-sm font-semibold transition-colors" href="#">About</a>
+<a class="text-deep-teal/70 hover:text-deep-teal text-sm font-semibold transition-colors" href="#">Services</a>
+<a class="text-deep-teal/70 hover:text-deep-teal text-sm font-semibold transition-colors" href="#">Contact</a>
+<button class="bg-primary hover:bg-primary/90 text-white px-6 py-2.5 rounded-full text-sm font-bold shadow-sm transition-all">
+                    Hire Me
+                </button>
+</nav>
+<!-- Mobile Menu Icon -->
+<div class="md:hidden">
+<span class="material-symbols-outlined text-deep-teal">menu</span>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex-grow px-8 md:px-16 pb-16">
+<!-- Hero Section -->
+<div class="mb-12">
+<h1 class="text-deep-teal text-5xl md:text-6xl font-black tracking-tight mb-4">My Latest Works</h1>
+<p class="text-deep-teal/60 text-lg max-w-2xl leading-relaxed">
+                    A collection of selected UI/UX design projects focused on solving complex problems with high-end aesthetics and user-centric flows.
+                </p>
+</div>
+<!-- Filters & Search Bar -->
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-6 mb-12">
+<div class="flex flex-wrap gap-3">
+<button class="bg-primary text-white px-6 py-2 rounded-full text-sm font-bold shadow-md">All</button>
+<button class="bg-white hover:bg-primary/10 text-deep-teal px-6 py-2 rounded-full text-sm font-bold transition-colors">App Design</button>
+<button class="bg-white hover:bg-primary/10 text-deep-teal px-6 py-2 rounded-full text-sm font-bold transition-colors">Web Design</button>
+<button class="bg-white hover:bg-primary/10 text-deep-teal px-6 py-2 rounded-full text-sm font-bold transition-colors">Branding</button>
+</div>
+<div class="relative w-full md:w-80">
+<div class="absolute inset-y-0 left-4 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-deep-teal/40 text-[20px]">search</span>
+</div>
+<input class="w-full bg-white border-none rounded-full py-3 pl-12 pr-6 text-sm text-deep-teal placeholder:text-deep-teal/30 focus:ring-2 focus:ring-primary/20 shadow-sm" placeholder="Search projects..." type="text"/>
+</div>
+</div>
+<!-- Portfolio Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+<!-- Project Card 1: Food Delivery -->
+<div class="group bg-white rounded-xl p-4 shadow-[0_10px_40px_-15px_rgba(0,0,0,0.05)] hover:shadow-[0_20px_60px_-15px_rgba(0,0,0,0.1)] transition-all flex flex-col">
+<div class="relative w-full aspect-[4/3] rounded-lg overflow-hidden mb-6 bg-orange-accent/10">
+<div class="absolute top-4 left-4 z-10">
+<span class="bg-orange-accent text-white px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-wider">App Design</span>
+</div>
+<div class="w-full h-full bg-center bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="Smartphone showing food delivery app screens" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBUKAJrLKRgD9YprVEbPDMlNr2hBzL8oIpjPYPulbsf3KevlV0AFQ0pBp4_QlOA7VlxdpobkNxqRF4fKO5zLvY3np_4WiRuyArwE08JqjoMsoHbv7rsoJ7YnWGt4hlkffAdnFBXEpUx_rBZO0v96cfhFr2P6v_mMNgrbKudLVapStQXqS-jhA0nU8muBgtqRZ5k6jqWJH7txko_9AqW5rNJb_dcKA7DWaXKrhofTA_0nUhb2PTbwLN8Wirqeslg3yWjJQqsyvivXmI");'></div>
+</div>
+<div class="flex items-center justify-between px-2 pb-2">
+<div>
+<h3 class="text-deep-teal text-xl font-bold mb-1">Food Delivery App</h3>
+<p class="text-deep-teal/50 text-xs font-medium uppercase tracking-widest">Mobile UI/UX</p>
+</div>
+<div class="bg-deep-teal/5 text-deep-teal size-10 rounded-full flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-all">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Project Card 2: Agency Website -->
+<div class="group bg-white rounded-xl p-4 shadow-[0_10px_40px_-15px_rgba(0,0,0,0.05)] hover:shadow-[0_20px_60px_-15px_rgba(0,0,0,0.1)] transition-all flex flex-col">
+<div class="relative w-full aspect-[4/3] rounded-lg overflow-hidden mb-6 bg-primary/10">
+<div class="absolute top-4 left-4 z-10">
+<span class="bg-primary text-white px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-wider">Web Design</span>
+</div>
+<div class="w-full h-full bg-center bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="Laptop mockup with a clean agency website" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDG0Fd7eVcW79axd1g-xZVBV8XY_UChmqwn98JV1dgxzg4sT-Cev84UAZ_zCHC2fzMMxQCgmZdt6bCdt7dxduk0b0hKnkT4CJNzKaKB3Krhxk63tq5U6an_XwjhFi-2upFvKgnA3Tc8f3YI88jfl4OF-kPyhbof-QQ-cgpPwmLYzuL3F4Ka90trQpxE9qy_oEWnbdqWLuwq1g7I0nKIniWP-tQbBo1oPaqqB-ilWE9U95pz1hNw8qQAy_i2yYtDNNrhJhZCIEbJ7-U");'></div>
+</div>
+<div class="flex items-center justify-between px-2 pb-2">
+<div>
+<h3 class="text-deep-teal text-xl font-bold mb-1">Agency Website</h3>
+<p class="text-deep-teal/50 text-xs font-medium uppercase tracking-widest">Digital Experience</p>
+</div>
+<div class="bg-deep-teal/5 text-deep-teal size-10 rounded-full flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-all">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Project Card 3: Brand Identity -->
+<div class="group bg-white rounded-xl p-4 shadow-[0_10px_40px_-15px_rgba(0,0,0,0.05)] hover:shadow-[0_20px_60px_-15px_rgba(0,0,0,0.1)] transition-all flex flex-col">
+<div class="relative w-full aspect-[4/3] rounded-lg overflow-hidden mb-6 bg-coral/10">
+<div class="absolute top-4 left-4 z-10">
+<span class="bg-coral text-white px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-wider">Branding</span>
+</div>
+<div class="w-full h-full bg-center bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="Business card and stationary branding mockup" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuAPpsamgz8yLT-SeDHIDC2divR7otu9eqmdlAuU8Aw9oiU4eW7ktfzsJn__HKnTPiaCr1uefoE429N-SGIMiQ3R_tVgtjyg7FzTnjByGVWE-9UVoiIf6KNJQgovhrnXPrChnEbD02QI1KjWVcrA5_BJpE8QDyICK8oyJ6nbyG8iRlGzzf5L6LnMDRAG5lw6_Q8qtvG1_wtjfcpIfMRWJsDdFi0yl3fR-JPBBN98WqQ2BRd6Rh1zWWXOi5ephv7pSLM_PkknQHrsSAk");'></div>
+</div>
+<div class="flex items-center justify-between px-2 pb-2">
+<div>
+<h3 class="text-deep-teal text-xl font-bold mb-1">Brand Identity</h3>
+<p class="text-deep-teal/50 text-xs font-medium uppercase tracking-widest">Visual Guidelines</p>
+</div>
+<div class="bg-deep-teal/5 text-deep-teal size-10 rounded-full flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-all">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Project Card 4: Fintech App -->
+<div class="group bg-white rounded-xl p-4 shadow-[0_10px_40px_-15px_rgba(0,0,0,0.05)] hover:shadow-[0_20px_60px_-15px_rgba(0,0,0,0.1)] transition-all flex flex-col">
+<div class="relative w-full aspect-[4/3] rounded-lg overflow-hidden mb-6 bg-orange-accent/10">
+<div class="absolute top-4 left-4 z-10">
+<span class="bg-orange-accent text-white px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-wider">App Design</span>
+</div>
+<div class="w-full h-full bg-center bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="Fintech banking dashboard on mobile" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBIcE1okiGb5GIlfXgfpz0oSpzHF_0DvnzIw8j0GcauUUByud52U_DwPxBkpctrZtP6vrSM9jI6yxaycBrhGILYUuhfoFU7sb4bzP3Z-PkIAfq38MQsQJMKUDYzuKOkEKx6S9N4BbD48rQKA2-2MT77-PwsdssfwtQ0nr6au5StY7XCK3nMGM4gwc2nOAe2tsMghxWGp6IJtGM48BXqaJCusSz8wGs2vfKntzjZcwSkMiY6R_1YINa6Wekz7Z1RUBVrnSdr8YkJDxM");'></div>
+</div>
+<div class="flex items-center justify-between px-2 pb-2">
+<div>
+<h3 class="text-deep-teal text-xl font-bold mb-1">Zen Finance</h3>
+<p class="text-deep-teal/50 text-xs font-medium uppercase tracking-widest">Dashboard Design</p>
+</div>
+<div class="bg-deep-teal/5 text-deep-teal size-10 rounded-full flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-all">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Project Card 5: E-commerce Web -->
+<div class="group bg-white rounded-xl p-4 shadow-[0_10px_40px_-15px_rgba(0,0,0,0.05)] hover:shadow-[0_20px_60px_-15px_rgba(0,0,0,0.1)] transition-all flex flex-col">
+<div class="relative w-full aspect-[4/3] rounded-lg overflow-hidden mb-6 bg-primary/10">
+<div class="absolute top-4 left-4 z-10">
+<span class="bg-primary text-white px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-wider">Web Design</span>
+</div>
+<div class="w-full h-full bg-center bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="Minimalist e-commerce shop interface" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBwnPBJ8z80erZkvXlN_jph0Lo8YBiZzGLXH3NJQ14522m_0D3V_BmRBUwb4gyzwJsHg2NeoA95EzX-lpzRU6IPco_DVF3wAscXHEDsoJPAF8GkjwBxYGeSKfdXRImFVsD9mZtOhLH238YrYVaaupp1tMOZ-O4TEM1HuDKjZABswCi57LxfqReBHPvHKu0u68HsQk8DooPcFDYG0JNaB1fSV86Bx3ZJa-RxXh-2iHsP3KKYbxFFA4IlBVgUHw1KEc7R5vDlvf0_fGc");'></div>
+</div>
+<div class="flex items-center justify-between px-2 pb-2">
+<div>
+<h3 class="text-deep-teal text-xl font-bold mb-1">Minimalist Shop</h3>
+<p class="text-deep-teal/50 text-xs font-medium uppercase tracking-widest">Web E-Commerce</p>
+</div>
+<div class="bg-deep-teal/5 text-deep-teal size-10 rounded-full flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-all">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</div>
+</div>
+</div>
+<!-- Project Card 6: Packaging Design -->
+<div class="group bg-white rounded-xl p-4 shadow-[0_10px_40px_-15px_rgba(0,0,0,0.05)] hover:shadow-[0_20px_60px_-15px_rgba(0,0,0,0.1)] transition-all flex flex-col">
+<div class="relative w-full aspect-[4/3] rounded-lg overflow-hidden mb-6 bg-coral/10">
+<div class="absolute top-4 left-4 z-10">
+<span class="bg-coral text-white px-3 py-1 rounded-full text-[10px] font-black uppercase tracking-wider">Branding</span>
+</div>
+<div class="w-full h-full bg-center bg-cover transition-transform duration-500 group-hover:scale-105" data-alt="Modern organic cosmetics packaging design" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuC4wEmBk7r-10SJwYNX08zEqyBZbbaF_M8G3-Zx9px77h8sWvxDioqchpdWCnV2ukbl-v43hmXaX6KjRyylklmZvzZzAvHVq-w2h0Mc_Y4RY4TBmqjqDxC3bAl69l-TBGhO3sg7aqjT6LebBB2ZGdA4wZuPns6W6URvfVHdj_Rgs6U5xwRAjSahqKiEOYz-zSwI8KNbsXVsqHWQUQ1oxauBMaVf0YtOl44_PRd0Fj57op3A80WshUXbWh8i9G4SKKQwKB9v8gnmopg");'></div>
+</div>
+<div class="flex items-center justify-between px-2 pb-2">
+<div>
+<h3 class="text-deep-teal text-xl font-bold mb-1">Eco Cosmetics</h3>
+<p class="text-deep-teal/50 text-xs font-medium uppercase tracking-widest">Package Branding</p>
+</div>
+<div class="bg-deep-teal/5 text-deep-teal size-10 rounded-full flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-all">
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- CTA Strip Section -->
+<footer class="px-8 md:px-16 py-12 bg-deep-teal/5 border-t border-deep-teal/5 mt-auto">
+<div class="flex flex-col md:flex-row items-center justify-between gap-8">
+<div>
+<h2 class="text-deep-teal text-3xl font-black mb-2 tracking-tight">Let’s make something amazing together</h2>
+<p class="text-deep-teal/60 font-medium">Have a project in mind? I'm available for new collaborations.</p>
+</div>
+<button class="bg-primary hover:bg-primary/90 text-white px-10 py-5 rounded-full text-lg font-bold shadow-xl transition-all transform hover:-translate-y-1">
+                    Start by saying hi
+                </button>
+</div>
+</footer>
+<!-- Small Site Footer -->
+<div class="px-16 py-6 flex flex-col md:flex-row items-center justify-between gap-4 text-xs font-bold text-deep-teal/30 uppercase tracking-widest">
+<p>© 2024 Binjan Studio. All rights reserved.</p>
+<div class="flex gap-8">
+<a class="hover:text-primary transition-colors" href="#">Dribbble</a>
+<a class="hover:text-primary transition-colors" href="#">Behance</a>
+<a class="hover:text-primary transition-colors" href="#">LinkedIn</a>
+</div>
+</div>
+</div>
+</body></html>

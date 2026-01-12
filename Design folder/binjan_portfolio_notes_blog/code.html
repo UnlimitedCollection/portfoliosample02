@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Binjan Portfolio - Notes</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#13ecec", // Teal accent
+                        "mustard": "#EDB33C", // Background mustard
+                        "cream": "#F8F7F1", // Card cream
+                        "background-light": "#EDB33C", 
+                        "background-dark": "#102222",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.5rem",
+                        "lg": "1rem",
+                        "xl": "1.5rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-mustard dark:bg-background-dark min-h-screen p-4 md:p-10 font-display">
+<!-- Main Content Container (The Large Cream Card) -->
+<main class="max-w-[1280px] mx-auto bg-cream dark:bg-[#1a2a2a] rounded-xl shadow-2xl overflow-hidden flex flex-col min-h-[90vh]">
+<!-- TopNavBar -->
+<header class="flex items-center justify-between whitespace-nowrap border-b border-solid border-black/5 dark:border-white/10 px-6 md:px-12 py-6">
+<div class="flex items-center gap-4 text-[#0d1b1b] dark:text-white">
+<div class="size-8 text-mustard dark:text-primary">
+<svg fill="currentColor" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M24 45.8096C19.6865 45.8096 15.4698 44.5305 11.8832 42.134C8.29667 39.7376 5.50128 36.3314 3.85056 32.3462C2.19985 28.361 1.76794 23.9758 2.60947 19.7452C3.451 15.5145 5.52816 11.6284 8.57829 8.5783C11.6284 5.52817 15.5145 3.45101 19.7452 2.60948C23.9758 1.76795 28.361 2.19986 32.3462 3.85057C36.3314 5.50129 39.7376 8.29668 42.134 11.8833C44.5305 15.4698 45.8096 19.6865 45.8096 24L24 24L24 45.8096Z"></path>
+</svg>
+</div>
+<h2 class="text-2xl font-bold leading-tight tracking-tight">Binjan</h2>
+</div>
+<div class="flex flex-1 justify-end gap-8 items-center">
+<nav class="hidden md:flex items-center gap-9 text-[#0d1b1b] dark:text-white">
+<a class="text-sm font-semibold hover:text-mustard transition-colors" href="#">Notes</a>
+<a class="text-sm font-semibold hover:text-mustard transition-colors" href="#">Work</a>
+<a class="text-sm font-semibold hover:text-mustard transition-colors" href="#">About</a>
+</nav>
+<button class="flex min-w-[120px] cursor-pointer items-center justify-center rounded-lg h-11 px-5 bg-primary text-[#0d1b1b] text-sm font-bold shadow-sm hover:brightness-95 transition-all">
+<span>Get in touch</span>
+</button>
+</div>
+</header>
+<!-- Content Area -->
+<div class="flex-1 px-6 md:px-12 py-10">
+<!-- Hero: Headline & Subtext -->
+<div class="max-w-3xl mx-auto text-center mb-12">
+<h1 class="text-[#0d1b1b] dark:text-white tracking-tight text-[48px] md:text-[64px] font-bold leading-tight pb-3">Notes</h1>
+<p class="text-[#0d1b1b]/70 dark:text-white/70 text-lg md:text-xl font-normal leading-relaxed">Reflections on design, process, and the industry.</p>
+</div>
+<!-- Search & Filter Area -->
+<div class="max-w-4xl mx-auto mb-16">
+<div class="flex flex-col md:flex-row gap-4">
+<!-- SearchBar -->
+<div class="flex-1">
+<label class="flex flex-col w-full h-14">
+<div class="flex w-full flex-1 items-stretch rounded-xl h-full border border-black/5 dark:border-white/10 bg-white dark:bg-[#233838]">
+<div class="text-[#4c9a9a] flex items-center justify-center pl-4">
+<span class="material-symbols-outlined">search</span>
+</div>
+<input class="form-input flex w-full flex-1 border-none bg-transparent focus:ring-0 text-[#0d1b1b] dark:text-white placeholder:text-[#4c9a9a] px-4 text-base" placeholder="Search notes..."/>
+</div>
+</label>
+</div>
+<!-- Chips (Categories) -->
+<div class="flex gap-2 flex-wrap items-center">
+<button class="flex h-10 items-center justify-center gap-x-2 rounded-lg bg-mustard/10 text-mustard border border-mustard/20 px-4 hover:bg-mustard/20 transition-colors">
+<span class="text-sm font-semibold">All Categories</span>
+<span class="material-symbols-outlined text-[20px]">expand_more</span>
+</button>
+</div>
+</div>
+<div class="flex gap-2 p-3 flex-wrap mt-2 overflow-x-auto">
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-1 rounded-full bg-primary/20 text-[#0d1b1b] dark:text-white px-4">
+<span class="text-xs font-bold uppercase tracking-wider">UI Design</span>
+</button>
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-1 rounded-full bg-black/5 dark:bg-white/5 text-[#0d1b1b] dark:text-white px-4">
+<span class="text-xs font-bold uppercase tracking-wider">UX Research</span>
+</button>
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-1 rounded-full bg-black/5 dark:bg-white/5 text-[#0d1b1b] dark:text-white px-4">
+<span class="text-xs font-bold uppercase tracking-wider">Process</span>
+</button>
+<button class="flex h-8 shrink-0 items-center justify-center gap-x-1 rounded-full bg-black/5 dark:bg-white/5 text-[#0d1b1b] dark:text-white px-4">
+<span class="text-xs font-bold uppercase tracking-wider">Case Study</span>
+</button>
+</div>
+</div>
+<!-- Featured Section -->
+<div class="grid grid-cols-12 gap-8 mb-20">
+<!-- Large Featured Post Card -->
+<article class="col-span-12 lg:col-span-8 group cursor-pointer">
+<div class="bg-white dark:bg-[#233838] rounded-xl overflow-hidden shadow-sm border border-black/5 dark:border-white/10 flex flex-col md:flex-row h-full">
+<div class="md:w-1/2 relative bg-primary/10 overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-primary/40 to-transparent"></div>
+<img class="w-full h-full object-cover mix-blend-multiply opacity-60 group-hover:scale-105 transition-transform duration-500" data-alt="Abstract teal geometric design showing flow" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBtYUGEeChpARVSHcFe2rqVl8dCf9h6LNJVVojo_1z-oRwI_3dOygfX_hShp3hvhFPBXRdjQFEpVstoFVXcszFapOjiOP9Ladhaa-b-VcLI3rk_KHjMY1Hks0LRINB2NgEGzg2Rm9v90Dp1319bJFnDghY8glD1MxCdXq9fpRDbdx7gl7cko9fibMMDFrhLdjcMX11rG0BYDgb_yMN7osjMBT9PfQSiutqHyhvDecCIAm8fk4OdadJDpjiKbkrAemSkT72w_hFMySQ"/>
+</div>
+<div class="md:w-1/2 p-8 flex flex-col justify-center">
+<div class="flex items-center gap-2 mb-4">
+<span class="bg-primary/20 text-[#0d1b1b] dark:text-white px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-tighter">Featured</span>
+<span class="text-[#0d1b1b]/50 dark:text-white/50 text-xs font-medium">5 min read</span>
+</div>
+<h3 class="text-2xl font-bold text-[#0d1b1b] dark:text-white mb-4 leading-tight group-hover:text-primary transition-colors">Designing simple flows that convert</h3>
+<p class="text-[#0d1b1b]/70 dark:text-white/70 text-base mb-6">Exploring how minimalism in UX can lead to higher conversion rates by reducing cognitive load and focusing user attention.</p>
+<div class="flex items-center gap-2 text-[#0d1b1b] dark:text-white font-bold text-sm">
+                                Read More <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</div>
+</div>
+</div>
+</article>
+<!-- Author Card -->
+<aside class="col-span-12 lg:col-span-4">
+<div class="bg-white dark:bg-[#233838] rounded-xl p-8 border border-black/5 dark:border-white/10 shadow-sm h-full flex flex-col items-center text-center">
+<div class="size-20 rounded-full bg-mustard/20 p-1 mb-4 overflow-hidden">
+<img class="w-full h-full object-cover rounded-full" data-alt="Professional circular portrait of Binjan" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB1UrZdEgjSdYE5as8a1ta3o22QLQsfCHMbATJp7aEROLLjPo7rn56iaIhqYK4bXkFt9Qn_TP5hE4jcWLnf7eNsiExLM8F1PwGCPFs5LVKTGSrbbgu628P72IN_rVm1HojxulhV9g4dYO4ZaQ7kY7_H3TujevxGuTvvXb2oqTRk7FqkyTDVqgqpXhnSQzt00KJmz-tYEyfjj0ycUXDn-3sR1FFnyCUJH47vk7UUZqU-QO0oGOEl2EjJSbG79ZaFW55RnDF3KnZeaDQ"/>
+</div>
+<h4 class="text-xl font-bold text-[#0d1b1b] dark:text-white mb-2">About Binjan</h4>
+<p class="text-[#0d1b1b]/70 dark:text-white/70 text-sm mb-8 leading-relaxed">
+                            A product designer obsessed with details and human behavior. Crafting digital experiences from London.
+                        </p>
+<div class="grid grid-cols-2 gap-4 w-full pt-6 border-t border-black/5 dark:border-white/10">
+<div class="flex flex-col">
+<span class="text-2xl font-bold text-mustard">285+</span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-[#0d1b1b]/40 dark:text-white/40">Projects</span>
+</div>
+<div class="flex flex-col">
+<span class="text-2xl font-bold text-mustard">190+</span>
+<span class="text-[10px] font-bold uppercase tracking-widest text-[#0d1b1b]/40 dark:text-white/40">Happy Clients</span>
+</div>
+</div>
+</div>
+</aside>
+</div>
+<!-- Notes Grid -->
+<div class="mb-20">
+<div class="flex items-center justify-between mb-8 border-b border-black/5 dark:border-white/10 pb-4">
+<h2 class="text-2xl font-bold text-[#0d1b1b] dark:text-white">Recent Notes</h2>
+<a class="text-sm font-bold text-mustard flex items-center gap-1 hover:underline" href="#">View All <span class="material-symbols-outlined text-[16px]">open_in_new</span></a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Note Card 1 -->
+<div class="bg-white dark:bg-[#233838] rounded-xl p-6 border border-black/5 dark:border-white/10 shadow-sm hover:shadow-md transition-all group cursor-pointer">
+<span class="inline-block bg-[#13ecec]/20 text-[#0d1b1b] dark:text-white px-3 py-1 rounded-full text-[10px] font-bold uppercase mb-4">UI Design</span>
+<h4 class="text-xl font-bold text-[#0d1b1b] dark:text-white mb-4 group-hover:text-primary transition-colors">Spacing rules I always follow</h4>
+<div class="flex items-center justify-between mt-auto">
+<span class="text-xs text-[#0d1b1b]/50 dark:text-white/50">Oct 12, 2023</span>
+<span class="material-symbols-outlined text-[#0d1b1b]/20 dark:text-white/20 group-hover:text-primary transition-colors">arrow_right_alt</span>
+</div>
+</div>
+<!-- Note Card 2 -->
+<div class="bg-white dark:bg-[#233838] rounded-xl p-6 border border-black/5 dark:border-white/10 shadow-sm hover:shadow-md transition-all group cursor-pointer">
+<span class="inline-block bg-[#EDB33C]/20 text-[#0d1b1b] dark:text-white px-3 py-1 rounded-full text-[10px] font-bold uppercase mb-4">Process</span>
+<h4 class="text-xl font-bold text-[#0d1b1b] dark:text-white mb-4 group-hover:text-mustard transition-colors">The power of micro-interactions</h4>
+<div class="flex items-center justify-between mt-auto">
+<span class="text-xs text-[#0d1b1b]/50 dark:text-white/50">Sep 28, 2023</span>
+<span class="material-symbols-outlined text-[#0d1b1b]/20 dark:text-white/20 group-hover:text-mustard transition-colors">arrow_right_alt</span>
+</div>
+</div>
+<!-- Note Card 3 -->
+<div class="bg-white dark:bg-[#233838] rounded-xl p-6 border border-black/5 dark:border-white/10 shadow-sm hover:shadow-md transition-all group cursor-pointer">
+<span class="inline-block bg-[#FF7F50]/20 text-[#0d1b1b] dark:text-white px-3 py-1 rounded-full text-[10px] font-bold uppercase mb-4">Typography</span>
+<h4 class="text-xl font-bold text-[#0d1b1b] dark:text-white mb-4 group-hover:text-[#FF7F50] transition-colors">Why I use Inter for everything</h4>
+<div class="flex items-center justify-between mt-auto">
+<span class="text-xs text-[#0d1b1b]/50 dark:text-white/50">Aug 15, 2023</span>
+<span class="material-symbols-outlined text-[#0d1b1b]/20 dark:text-white/20 group-hover:text-[#FF7F50] transition-colors">arrow_right_alt</span>
+</div>
+</div>
+<!-- Note Card 4 -->
+<div class="bg-white dark:bg-[#233838] rounded-xl p-6 border border-black/5 dark:border-white/10 shadow-sm hover:shadow-md transition-all group cursor-pointer">
+<span class="inline-block bg-[#13ecec]/20 text-[#0d1b1b] dark:text-white px-3 py-1 rounded-full text-[10px] font-bold uppercase mb-4">Research</span>
+<h4 class="text-xl font-bold text-[#0d1b1b] dark:text-white mb-4 group-hover:text-primary transition-colors">Interviewing users without bias</h4>
+<div class="flex items-center justify-between mt-auto">
+<span class="text-xs text-[#0d1b1b]/50 dark:text-white/50">July 22, 2023</span>
+<span class="material-symbols-outlined text-[#0d1b1b]/20 dark:text-white/20 group-hover:text-primary transition-colors">arrow_right_alt</span>
+</div>
+</div>
+<!-- Note Card 5 -->
+<div class="bg-white dark:bg-[#233838] rounded-xl p-6 border border-black/5 dark:border-white/10 shadow-sm hover:shadow-md transition-all group cursor-pointer">
+<span class="inline-block bg-[#FFD700]/20 text-[#0d1b1b] dark:text-white px-3 py-1 rounded-full text-[10px] font-bold uppercase mb-4">Branding</span>
+<h4 class="text-xl font-bold text-[#0d1b1b] dark:text-white mb-4 group-hover:text-mustard transition-colors">Modern minimalism in 2024</h4>
+<div class="flex items-center justify-between mt-auto">
+<span class="text-xs text-[#0d1b1b]/50 dark:text-white/50">June 10, 2023</span>
+<span class="material-symbols-outlined text-[#0d1b1b]/20 dark:text-white/20 group-hover:text-mustard transition-colors">arrow_right_alt</span>
+</div>
+</div>
+<!-- Note Card 6 -->
+<div class="bg-white dark:bg-[#233838] rounded-xl p-6 border border-black/5 dark:border-white/10 shadow-sm hover:shadow-md transition-all group cursor-pointer">
+<span class="inline-block bg-[#13ecec]/20 text-[#0d1b1b] dark:text-white px-3 py-1 rounded-full text-[10px] font-bold uppercase mb-4">UX Strategy</span>
+<h4 class="text-xl font-bold text-[#0d1b1b] dark:text-white mb-4 group-hover:text-primary transition-colors">Building scalable design systems</h4>
+<div class="flex items-center justify-between mt-auto">
+<span class="text-xs text-[#0d1b1b]/50 dark:text-white/50">May 05, 2023</span>
+<span class="material-symbols-outlined text-[#0d1b1b]/20 dark:text-white/20 group-hover:text-primary transition-colors">arrow_right_alt</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Footer -->
+<footer class="bg-black/5 dark:bg-white/5 px-6 md:px-12 py-8 mt-auto">
+<div class="flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex items-center gap-2 text-[#0d1b1b]/50 dark:text-white/50">
+<span class="text-sm font-medium">© 2024 Binjan Design Portfolio. All rights reserved.</span>
+</div>
+<div class="flex gap-6">
+<a class="text-[#0d1b1b]/50 dark:text-white/50 hover:text-mustard text-sm font-bold uppercase tracking-widest transition-colors" href="#">Twitter</a>
+<a class="text-[#0d1b1b]/50 dark:text-white/50 hover:text-mustard text-sm font-bold uppercase tracking-widest transition-colors" href="#">Dribbble</a>
+<a class="text-[#0d1b1b]/50 dark:text-white/50 hover:text-mustard text-sm font-bold uppercase tracking-widest transition-colors" href="#">LinkedIn</a>
+</div>
+</div>
+</footer>
+</main>
+<!-- Simple Scroll Indicator or Decoration -->
+<div class="fixed bottom-4 right-4 md:bottom-10 md:right-10 flex flex-col gap-2">
+<div class="size-10 bg-primary text-[#0d1b1b] rounded-full flex items-center justify-center shadow-lg cursor-pointer hover:scale-110 transition-transform">
+<span class="material-symbols-outlined">expand_less</span>
+</div>
+</div>
+</body></html>
