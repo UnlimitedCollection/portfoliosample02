@@ -1,5 +1,6 @@
 import Image from "next/image";
 import { Button } from "@/components/ui/Button";
+import Link from "next/link";
 
 export default function ServiceHero() {
     return (
@@ -12,12 +13,14 @@ export default function ServiceHero() {
                     What I can do to help your product and brand.
                 </p>
                 <div className="mt-4">
-                    <Button variant="secondary" size="lg" className="gap-2">
-                        Contact Me
-                        <span className="material-symbols-outlined text-sm">
-                            arrow_forward
-                        </span>
-                    </Button>
+                    <Link href="mailto:hello@binjan.com">
+                        <Button variant="secondary" size="lg" className="gap-2">
+                            Contact Me
+                            <span className="material-symbols-outlined text-sm">
+                                arrow_forward
+                            </span>
+                        </Button>
+                    </Link>
                 </div>
             </div>
             {/* Image removed as per user request */}

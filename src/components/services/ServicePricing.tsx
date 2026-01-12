@@ -1,4 +1,5 @@
 import { Button } from "@/components/ui/Button";
+import Link from "next/link";
 
 const services = [
     {
@@ -14,6 +15,7 @@ const services = [
             "Responsive layouts",
         ],
         buttonText: "View case studies",
+        link: "/works?filter=Web Design",
         colors: {
             bg: "bg-primary/20",
             text: "text-deep-teal",
@@ -32,6 +34,7 @@ const services = [
         tag: "Mobile",
         features: ["iOS/Android UI", "UX flows", "Wireframes", "Prototypes"],
         buttonText: "See app work",
+        link: "/works?filter=App Design",
         colors: {
             bg: "bg-mustard/20",
             text: "text-mustard",
@@ -50,6 +53,7 @@ const services = [
         tag: "Branding",
         features: ["Logo + marks", "Color + type", "Guidelines", "Social templates"],
         buttonText: "Explore branding",
+        link: "/works?filter=Branding",
         colors: {
             bg: "bg-coral/20",
             text: "text-coral",
@@ -106,9 +110,9 @@ export default function ServicePricing() {
                             </li>
                         ))}
                     </ul>
-                    <button className={`mt-auto w-full py-3 rounded-lg border-2 ${service.colors.btnBorder} text-deep-teal text-sm font-bold ${service.colors.btnHover} transition-colors cursor-pointer`}>
+                    <Link href={service.link!} className={`mt-auto w-full py-3 rounded-lg border-2 ${service.colors.btnBorder} text-deep-teal text-sm font-bold ${service.colors.btnHover} transition-colors cursor-pointer text-center block`}>
                         {service.buttonText}
-                    </button>
+                    </Link>
                 </div>
             ))}
         </section>

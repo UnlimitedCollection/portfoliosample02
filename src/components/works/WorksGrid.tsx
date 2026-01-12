@@ -1,6 +1,7 @@
 "use client";
 
 import { useState, useMemo } from "react";
+import Image from "next/image";
 import { Project, ProjectCategory, projects } from "@/data/projects";
 import { twMerge } from "tailwind-merge";
 
@@ -79,10 +80,12 @@ export default function WorksGrid() {
                                     {project.category}
                                 </span>
                             </div>
-                            <div
-                                className="w-full h-full bg-center bg-cover transition-transform duration-500 group-hover:scale-105"
-                                style={{ backgroundImage: `url("${project.image}")` }}
-                            ></div>
+                            <Image
+                                src={project.image}
+                                alt={project.title}
+                                fill
+                                className="object-cover transition-transform duration-500 group-hover:scale-105"
+                            />
                         </div>
                         <div className="flex items-center justify-between px-2 pb-2">
                             <div>
